@@ -1,73 +1,79 @@
-# React + TypeScript + Vite
+# 🌌 Multiverse Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive portfolio where each theme transforms the entire UI, layout, and experience.
 
-Currently, two official plugins are available:
+Instead of a traditional portfolio, this project showcases multiple "universes" (themes), where each tab behaves like a completely different application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Concept
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 1 App → 10 Experiences
+* Each theme changes:
 
-## Expanding the ESLint configuration
+  * UI Design
+  * Layout
+  * Animations
+  * Interaction patterns
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Examples:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* 🕷 Marvel → Futuristic HUD UI
+* 🦇 Batman → Dark brutalist design
+* 🦸 Superman → Clean modern UI
+* 🚀 Space → Sci-fi interface
+* 💻 Matrix → Terminal-style experience
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠 Tech Stack
+
+* React (Vite)
+* TypeScript
+* Tailwind CSS (planned)
+* Framer Motion (planned)
+* AI-assisted development (Cursor)
+
+---
+
+## 🧠 Why this project?
+
+This is not just a portfolio.
+
+It demonstrates:
+
+* Design thinking
+* Ability to build scalable UI systems
+* Advanced state management
+* Creative frontend engineering
+
+---
+
+## 📦 Project Status
+
+🚧 Currently in development
+Next milestone: Theme Engine implementation
+
+---
+
+## ⚙️ Setup
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🔥 Future Plans
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* Theme-based animation engine
+* Micro-interactions per theme
+* Sound-based UI (experimental)
+* Production-grade UI polish
+
+---
+
+## 👨‍💻 Author
+
+Hitesh Singhal
